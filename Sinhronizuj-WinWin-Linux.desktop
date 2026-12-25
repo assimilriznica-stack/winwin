@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Sinhronizuj WinWin
+Comment=Preuzmi i pošalji WinWin izmene između Linuxa i Windowsa
+Exec=bash -c "/media/jln/disk2t/Linux/Projekti/WinWin/Sinhronizuj-WinWin-prikaz.sh"
+Path=/media/jln/disk2t/Linux/Projekti/WinWin
+Icon=/media/jln/disk2t/Linux/Projekti/WinWin/assets/icons/linux/hicolor/512x512/apps/winwin.png
+Terminal=true
+Categories=Utility;
